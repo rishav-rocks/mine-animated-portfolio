@@ -46,24 +46,24 @@ const Services = () => {
       </motion.div>
       <motion.div className="listContainer">
         <motion.div className="box" whileHover={{ backgroundColor: "lightgray", color: "black" }}>
-            <h2>Branding</h2>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed eligendi esse blanditiis at sit reprehenderit voluptatibus sequi in? Voluptate repellat enim accusamus nemo. Excepturi maxime temporibus eius, quasi dicta adipisci?</p>
-            <button>Go</button>
+            <h2>Code-Inspired</h2>
+            <p>I turn clean code into clean design. From pixel-perfect layouts to responsive experiences — I brand your business with modern, user-friendly interfaces.</p>
+            <button>Explore Build</button>
         </motion.div>
                 <motion.div className="box" whileHover={{ backgroundColor: "lightgray", color: "black" }}>
-            <h2>Branding</h2>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed eligendi esse blanditiis at sit reprehenderit voluptatibus sequi in? Voluptate repellat enim accusamus nemo. Excepturi maxime temporibus eius, quasi dicta adipisci?</p>
-            <button>Go</button>
+            <h2>UI/UX Focused</h2>
+            <p>A great brand starts with a great interface. I design and develop interactive, responsive, and accessible front-end experiences that make your brand unforgettable.</p>
+            <button>Explore Build</button>
         </motion.div>
          <motion.div className="box" whileHover={{ backgroundColor: "lightgray", color: "black" }}>
-            <h2>Branding</h2>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed eligendi esse blanditiis at sit reprehenderit voluptatibus sequi in? Voluptate repellat enim accusamus nemo. Excepturi maxime temporibus eius, quasi dicta adipisci?</p>
-            <button>Go</button>
+            <h2>Performance & Aesthetics</h2>
+            <p>I believe in fast, beautiful, and functional. My branding work blends cutting-edge visuals with high-performance front-end development</p>
+            <button>Explore Build</button>
         </motion.div>
          <motion.div className="box" whileHover={{ backgroundColor: "lightgray", color: "black" }}>
-            <h2>Branding</h2>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed eligendi esse blanditiis at sit reprehenderit voluptatibus sequi in? Voluptate repellat enim accusamus nemo. Excepturi maxime temporibus eius, quasi dicta adipisci?</p>
-            <button>Go</button>
+            <h2>Creative Developer Vibe</h2>
+            <p>From HTML to WOW — I craft sleek, engaging, and performance-driven brand experiences that turn visitors into fans.</p>
+            <button>Explore Build</button>
         </motion.div>
       </motion.div>
     </motion.div>

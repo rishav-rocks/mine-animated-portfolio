@@ -74,7 +74,7 @@ const Hero = () => {
         Frontend Developer UI Designer React Developer Web Developer
       </motion.div>
       <div className="imageContainer">
-        <img src="/hero.png" alt="" />
+        <img src="/rishav.png" alt="" />
       </div>
     </div>
   );
