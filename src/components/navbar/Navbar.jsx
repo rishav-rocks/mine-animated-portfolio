@@ -13,17 +13,17 @@ const Navbar = () => {
           
         </motion.span>
         <div className="social">
-          <a href="#">
+          <a href="https://www.facebook.com/rishav.karmakar.739">
             <img src="facebook.png" alt="" />
           </a>
-          <a href="#">
+          <a href="https://www.youtube.com/@rishavkarmakar4540">
             <img src="youtube.png" alt="" />
           </a>
-          <a href="#">
-            <img src="instagram.png" alt="" />
+          <a href="https://linkedin.com/in/rishav-karmakar-34ba031b3">
+            <img src="linkdin.png" alt="" />
           </a>
-          <a href="#">
-            <img src="dribbble.png" alt="" />
+          <a href="https://github.com/rishav-rocks">
+            <img src="github.webp" alt="" />
           </a>
         </div>
       </div>
